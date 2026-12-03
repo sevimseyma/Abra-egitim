@@ -1,0 +1,4 @@
+{"birlesim": [5, 6, 7, 12, 17, 18, 23, 25, 36, 64], "birlesim_sure": "0.0000052000", "kesisim": [5, 12], "kesisim_sure": "0.0000028000", "fark12": [18, 25, 36, 64], "fark12_sure": "0.0000020000", "fark21": [6, 7, 17, 23], "fark21_sure": "0.0000008000"}{
+    "en hizli islem": "fark21 islemi",
+    "en yavas islem": "birlesim islemi"
+}
