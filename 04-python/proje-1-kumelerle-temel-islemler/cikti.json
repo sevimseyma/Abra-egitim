@@ -1,4 +1,4 @@
-{"birlesim": [5, 6, 7, 12, 17, 18, 23, 25, 36, 64], "birlesim_sure": "0.0000052000", "kesisim": [5, 12], "kesisim_sure": "0.0000028000", "fark12": [18, 25, 36, 64], "fark12_sure": "0.0000020000", "fark21": [6, 7, 17, 23], "fark21_sure": "0.0000008000"}{
+{"birlesim": [5, 6, 7, 12, 17, 18, 23, 25, 36, 64, 72], "birlesim_sure": 7.90000194683671e-06, "kesisim": [5, 12, 25], "kesisim_sure": 3.5000011848751456e-06, "fark12": [18, 36, 64, 72], "fark12_sure": 2.3000029614195228e-06, "fark21": [6, 7, 17, 23], "fark21_sure": 1.1000010999850929e-06,
     "en hizli islem": "fark21 islemi",
     "en yavas islem": "birlesim islemi"
 }

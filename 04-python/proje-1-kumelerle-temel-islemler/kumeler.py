@@ -1,12 +1,20 @@
 import json
 import os
+import sys
 import time
 
-dosyaad=input(" Okumak istediğiniz JSON dosyanın adını giriniz: ")
+dosyaad=input(" Okumak istediğiniz JSON dosyasının adını giriniz: ").strip()
 klasor = os.path.dirname(__file__)
 tam_yol = os.path.join(klasor, dosyaad)
-with open(tam_yol,"r",encoding="utf-8") as f:
-    ceviri=(json.load(f))
+try:
+    with open(tam_yol,"r",encoding="utf-8") as f:
+        ceviri=(json.load(f))
+except FileNotFoundError:
+    print(f"{dosyaad} dosyası bulunamadı. Lütfen dosya adını kontrol ediniz.")
+    sys.exit()
+except (json.JSONDecodeError, KeyError):
+    print("Hata: JSON formatı bozuk veya beklenen 'kume1'/'kume2' anahtarları eksik.")
+    sys.exit()
 
 kume1=set(ceviri["kume1"])
 kume2=set(ceviri["kume2"])
@@ -32,11 +40,16 @@ enyavas=sure_sirala[-1][1]
 tam_yol = os.path.join(klasor, "cikti.json")
 with open(tam_yol, "w", encoding="utf-8") as f:
     json.dump({"birlesim": sorted(birlesimsonuc),
-               "birlesim_sure": f"{birlesimsure:.10f}",
+               "birlesim_sure": birlesimsure,
                "kesisim": sorted(kesisimsonuc),
-               "kesisim_sure": f"{kesisimsure:.10f}",
+               "kesisim_sure": kesisimsure,
                "fark12": sorted(fark12sonuc),
-               "fark12_sure": f"{fark12sure:.10f}",
+               "fark12_sure": fark12sure,
                "fark21": sorted(fark21sonuc),
-               "fark21_sure":f"{fark21sure:.10f}"}, f)
-    json.dump({"en hizli islem": enhizli, "en yavas islem": enyavas}, f,indent=4)
+               "fark21_sure":fark21sure}, f)
+
+with open(tam_yol, "r+", encoding="utf-8") as f:
+    icerik = f.read()
+    f.seek(len(icerik) - 1)  
+    f.write(f',\n    "en hizli islem": "{enhizli}",\n    "en yavas islem": "{enyavas}"\n}}')
+    
