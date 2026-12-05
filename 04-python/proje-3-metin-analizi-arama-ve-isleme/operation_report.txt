@@ -1,0 +1,17 @@
+### Metin Analizi Raporu ###
+Toplam Kelime Sayısı: 93
+Ortalama Kelime Uzunluğu: 6.89
+En Çok Geçen Kelime: 've' (5 kez)
+Toplam Cümle Sayısı: 9
+Aranan Kelime: ?
+Aranan Kelimenin Metin İçindeki Sayısı: 0
+Değiştirilen Kelime: -
+Degistirilen Kelime Sayisi: 0
+
+### Islem Sureleri ###
+Analiz Süresi: 0.000215 saniye
+Kelime arama Süresi: 0.000017 saniye
+Kelime değiştirme süresi: 0.000000 saniye
+
+En uzun işlem : Analiz=0.000215 saniye
+En kısa işlem : Arama=0.000017 saniye
