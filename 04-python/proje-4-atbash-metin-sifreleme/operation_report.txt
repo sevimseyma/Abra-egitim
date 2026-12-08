@@ -1,0 +1,12 @@
+### Atbash Şifreleme ve Çözme Raporu ###
+1. İşlem Türü: Atbash Şifreleme
+   Giriş Dosyası: giris.txt
+   Çıkış Dosyası: sifrelenmis_metin.txt
+   İşlem Süresi: 0.000041 saniye
+
+2. İşlem Türü: Atbash Şifre Çözme
+   Giriş Dosyası: sifrelenmis_metin.txt
+   Çıkış Dosyası: cozulmus_metin.txt
+   İşlem Süresi: 0.000034 saniye
+
+Bütünlük Doğrulaması: Doğru:)
