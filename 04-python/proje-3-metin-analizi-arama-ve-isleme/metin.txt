@@ -1,5 +1,5 @@
-Açık kaynak yazılım geliştirme süreçleri, modern mühendislik dünyasında hız ve güvenilirlik sağlar. İyi tasarlanmış bir yazılım mimarisi, karmaşık problemleri küçük ve yönetilebilir parçalara ayırır. Bu yaklaşım sayesinde ekipler aynı proje üzerinde birbirini engellemeden çalışabilir.
+Açık kaynak sistem geliştirme süreçleri, modern mühendislik dünyasında hız ve güvenilirlik sağlar. İyi tasarlanmış bir sistem mimarisi, karmaşık problemleri küçük ve yönetilebilir parçalara ayırır. Bu yaklaşım sayesinde ekipler aynı proje üzerinde birbirini engellemeden çalışabilir.
 
-Kod kalitesini artırmak için düzenli test ve dokümantasyon şarttır. Bir yazılım projesinde hata ayıklama süresi, plansız yazılan kodlarda katlanarak büyür! Peki bu maliyeti düşürmek mümkün müdür? Elbette; modüler yapı kurmak ve standartlara uymak geliştirme sürecini doğrudan hızlandırır.
+Kod kalitesini artırmak için düzenli test ve dokümantasyon şarttır. Bir sistem projesinde hata ayıklama süresi, plansız yazılan kodlarda katlanarak büyür! Peki bu maliyeti düşürmek mümkün müdür? Elbette; modüler yapı kurmak ve standartlara uymak geliştirme sürecini doğrudan hızlandırır.
 
-Sonuç olarak başarılı bir yazılım, yalnızca çalışan kodlardan oluşmaz. Okunabilir, sürdürülebilir ve ölçülebilir sistemler kuran geliştiriciler her zaman bir adım önde olur.
+Sonuç olarak başarılı bir sistem, yalnızca çalışan kodlardan oluşmaz. Okunabilir, sürdürülebilir ve ölçülebilir sistemler kuran geliştiriciler her zaman bir adım önde olur.

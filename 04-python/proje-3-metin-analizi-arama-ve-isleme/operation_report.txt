@@ -3,15 +3,15 @@ Toplam Kelime Sayısı: 93
 Ortalama Kelime Uzunluğu: 6.89
 En Çok Geçen Kelime: 've' (5 kez)
 Toplam Cümle Sayısı: 9
-Aranan Kelime: ?
-Aranan Kelimenin Metin İçindeki Sayısı: 0
-Değiştirilen Kelime: -
-Degistirilen Kelime Sayisi: 0
+Aranan Kelime: yazılım
+Aranan Kelimenin Metin İçindeki Sayısı: 4
+Değiştirilen Kelime: sistem
+Degistirilen Kelime Sayisi: 4
 
 ### Islem Sureleri ###
-Analiz Süresi: 0.000215 saniye
-Kelime arama Süresi: 0.000017 saniye
-Kelime değiştirme süresi: 0.000000 saniye
+Analiz Süresi: 0.000172 saniye
+Kelime arama Süresi: 0.000018 saniye
+Kelime değiştirme süresi: 0.001545 saniye
 
-En uzun işlem : Analiz=0.000215 saniye
-En kısa işlem : Arama=0.000017 saniye
+En uzun işlem : Kelime Değiştirme=0.001545 saniye
+En kısa işlem : Arama=0.000018 saniye
