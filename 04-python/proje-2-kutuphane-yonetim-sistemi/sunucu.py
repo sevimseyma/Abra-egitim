@@ -34,7 +34,8 @@ while True:
             "isbn": istek["isbn"],
             "ad": istek["ad"],
             "yazar": istek["yazar"],
-            "adet": int(istek["adet"])
+            "adet": int(istek["adet"]),
+            "toplam_adet": int(istek["adet"])
         }
         kitaplar.append(yeni_kitap)
         kitaplari_kaydet(kitaplar)
@@ -70,10 +71,13 @@ while True:
          isbn=istek.get("isbn","")
          for kitap in kitaplar:
             if isbn==kitap["isbn"]:
-                kitap["adet"]+=1
-                kitaplari_kaydet(kitaplar)
-         cevap = {"durum": "ok", "mesaj": "İade etme işlemi başarıyla tamamlandı.","kitaplar": kitaplar}
-    
+                if kitap["adet"] < kitap["toplam_adet"]:
+                    kitap["adet"] += 1
+                    kitaplari_kaydet(kitaplar)
+                    cevap = {"durum": "ok", "mesaj": "İade işlemi tamamlandı.", "kitaplar": kitaplar}
+                else:
+                    cevap = {"durum": "hata", "mesaj": "Bu kitabın tüm kopyaları zaten kütüphanede!"}
+        
     else:
         cevap = {"durum": "hata", "mesaj": "Bilinmeyen işlem"}
 

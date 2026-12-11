@@ -1,4 +1,107 @@
 [
-  {"isbn": "9789750719387", "ad": "Kürk Mantolu Madonna", "yazar": "Sabahattin Ali", "adet": 3},
-  {"isbn": "9789754589023", "ad": "Suç ve Ceza", "yazar": "Fyodor Dostoyevski", "adet": 2}
+  {
+    "isbn": "9789753638029",
+    "ad": "Kürk Mantolu Madonna",
+    "yazar": "Sabahattin Ali",
+    "adet": 4,
+    "toplam_adet": 4
+  },
+  {
+    "isbn": "9789753638036",
+    "ad": "İçimizdeki Şeytan",
+    "yazar": "Sabahattin Ali",
+    "adet": 3,
+    "toplam_adet": 3
+  },
+  {
+    "isbn": "9789753638043",
+    "ad": "Kuyucaklı Yusuf",
+    "yazar": "Sabahattin Ali",
+    "adet": 2,
+    "toplam_adet": 2
+  },
+  {
+    "isbn": "9789750718533",
+    "ad": "1984",
+    "yazar": "George Orwell",
+    "adet": 0,
+    "toplam_adet": 3
+  },
+  {
+    "isbn": "9789750719387",
+    "ad": "Hayvan Çiftliği",
+    "yazar": "George Orwell",
+    "adet": 5,
+    "toplam_adet": 5
+  },
+  {
+    "isbn": "9789754589023",
+    "ad": "Suç ve Ceza",
+    "yazar": "Fyodor Dostoyevski",
+    "adet": 2,
+    "toplam_adet": 2
+  },
+  {
+    "isbn": "9789754587500",
+    "ad": "Beyaz Geceler",
+    "yazar": "Fyodor Dostoyevski",
+    "adet": 4,
+    "toplam_adet": 4
+  },
+  {
+    "isbn": "9789750802942",
+    "ad": "Tutunamayanlar",
+    "yazar": "Oğuz Atay",
+    "adet": 2,
+    "toplam_adet": 2
+  },
+  {
+    "isbn": "9789750803000",
+    "ad": "Tehlikeli Oyunlar",
+    "yazar": "Oğuz Atay",
+    "adet": 3,
+    "toplam_adet": 3
+  },
+  {
+    "isbn": "9789750726439",
+    "ad": "Simyacı",
+    "yazar": "Paulo Coelho",
+    "adet": 6,
+    "toplam_adet": 6
+  },
+  {
+    "isbn": "9786053606116",
+    "ad": "Satranç",
+    "yazar": "Stefan Zweig",
+    "adet": 5,
+    "toplam_adet": 5
+  },
+  {
+    "isbn": "9786053606604",
+    "ad": "Bilinmeyen Bir Kadının Mektubu",
+    "yazar": "Stefan Zweig",
+    "adet": 3,
+    "toplam_adet": 3
+  },
+  {
+    "isbn": "9789754700114",
+    "ad": "Saatleri Ayarlama Enstitüsü",
+    "yazar": "Ahmet Hamdi Tanpınar",
+    "adet": 2,
+    "toplam_adet": 2
+  },
+  {
+    "isbn": "9789750738609",
+    "ad": "Şeker Portakalı",
+    "yazar": "José Mauro de Vasconcelos",
+    "adet": 4,
+    "toplam_adet": 4
+  },
+  {
+    "isbn": "9786053757818",
+    "ad": "Dune",
+    "yazar": "Frank Herbert",
+    "adet": 1,
+    "toplam_adet": 2
+  }
 ]
